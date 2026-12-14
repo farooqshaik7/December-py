@@ -83,7 +83,8 @@
 #     print(x)
 #     x += 1
 
-#
+for i in range(1, 301):
+    print(i)
 
 
 
@@ -158,3 +159,5 @@ def days_in_month(year, month):
 print(is_leap(2017))
 
 print(days_in_month(2002, 11))
+
+
