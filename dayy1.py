@@ -83,8 +83,8 @@
 #     print(x)
 #     x += 1
 
-for i in range(1, 301):
-    print(i)
+# for i in range(1, 301):
+#     print(i)
 
 
 
@@ -103,61 +103,85 @@ for i in range(1, 301):
           # FUNCTIONS #
 
 
-def hello_func():
-    return 'Hello Function'   
+# def hello_func():
+#     return 'Hello Function'   
 
-print(hello_func())
+# print(hello_func())
 
-#
+# #
 
-def hello_funct(greeting):
-    return '{} Function.'.format(greeting)
-print(hello_funct('Hi'))
-
-
-#
-
-def hello_functi(greeting, name = 'You'):
-    return '{}, {}'.format(greeting, name)
-
-print(hello_functi('hi', name = 'corey'))
-
-#
-
-def student_info(*args, **kwargs):
-    print(args)
-    print(kwargs)
-
-student_info('Math', 'Art', name = 'John', age= 22)
-
-#
-
-def students_info(*args, **kwargs):
-    print(args)
-    print(kwargs)
-
-courses = ['math', 'Art']
-info = {'name': 'john', 'age': 20}
-
-students_info(*courses, **info)
-
-#
-
-month_days = [0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
-
-def is_leap(year):
-    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)
+# def hello_funct(greeting):
+#     return '{} Function.'.format(greeting)
+# print(hello_funct('Hi'))
 
 
-def days_in_month(year, month):
-    if not 1 <= month <= 12:
-        return 'Invalid month'
-    if month == 2 and is_leap(year):
-        return 29
-    return month_days[month]
+# #
 
-print(is_leap(2017))
+# def hello_functi(greeting, name = 'You'):
+#     return '{}, {}'.format(greeting, name)
 
-print(days_in_month(2002, 11))
+# print(hello_functi('hi', name = 'corey'))
+
+# #
+
+# def student_info(*args, **kwargs):
+#     print(args)
+#     print(kwargs)
+
+# student_info('Math', 'Art', name = 'John', age= 22)
+
+# #
+
+# def students_info(*args, **kwargs):
+#     print(args)
+#     print(kwargs)
+
+# courses = ['math', 'Art']
+# info = {'name': 'john', 'age': 20}
+
+# students_info(*courses, **info)
+
+# 
+
+# month_days = [0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+
+# def is_leap(year):
+#     return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)
 
 
+# def days_in_month(year, month):
+#     if not 1 <= month <= 12:
+#         return 'Invalid month'
+#     if month == 2 and is_leap(year):
+#         return 29
+#     return month_days[month]
+
+# print(is_leap(2017))
+
+# print(days_in_month(2002, 11))
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    # MODULES #
+
+
+print("Imported dayy1...")
+
+test = 'Test string'
+
+def find_index(to_search, target):
+    for i, value in enumerate(to_search):
+        if value ==  target:
+            return i
+
+    return -1
